@@ -13,4 +13,4 @@
 [xsecure]: https://github.com/Innovix-Matrix-Systems/ims-laravel-api-starter/wiki/XSECURE-setup
 [healthcheck]: https://github.com/Innovix-Matrix-Systems/ims-laravel-api-starter/wiki/App-Health-Check
 [test]: https://github.com/Innovix-Matrix-Systems/ims-laravel-api-starter/wiki/Running-Tests
-[extra]: https://github.com/Innovix-Matrix-Systems/ims-laravel-admin-starter/wiki/Extra-information's
+[extra]: https://github.com/Innovix-Matrix-Systems/ims-laravel-api-starter/wiki/Extra-information's
