@@ -4,6 +4,7 @@
    Select your preferred local development tool, such as [Laragon](https://github.com/leokhoa/laragon),[Laravel Herd](https://herd.laravel.com), XAMPP, WAMP, or any other tool that suits your needs.
 
    ### Version Requirments ###
+   - Node 16+
    - PHP version 8.2+
    - MYSQL version 8.0+
 
