@@ -16,3 +16,9 @@ Upon hitting the health check endpoint, the app should respond with a JSON objec
     "database": true,
     "migration": true
 }
+```
+If you receive a response like this, congratulations! Your app is healthy and functioning correctly.
+
+Verifying the health of your application is an essential step to ensure that all components and services are running as expected. This check can help you identify and resolve issues promptly.
+
+Remember to perform this health check regularly, especially after making significant changes to your application or its environment.
