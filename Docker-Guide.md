@@ -1,8 +1,6 @@
 1.**Configure Your Environment:**
 
-   Update your `.env` file with the correct database credentials.
-
-   *Copy .env.example to .env:*
+   Copy `.env.example` to `.env`:
 
    Before proceeding, copy the .env.example file to .env to set up your environment variables:
 
