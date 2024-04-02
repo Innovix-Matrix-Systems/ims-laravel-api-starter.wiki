@@ -12,7 +12,23 @@
 
    Update your `.env` file with the correct database credentials.
 
+   *Copy .env.example to .env:*
+
+   Before proceeding, copy the .env.example file to .env to set up your environment variables:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+
 3. **Install Dependencies:**
+
+   To install local development packages, including Husky and other Laravel-specific packages, run the following commands:
+
+   ```bash
+   npm install #for husky and other Laravel packages
+   npx husky install #only once
+   ```
 
    Run the following command to install the required dependencies using Composer:
 
