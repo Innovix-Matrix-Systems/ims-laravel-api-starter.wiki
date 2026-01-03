@@ -1,46 +1,73 @@
+# Quick Start Guide
 
-1. **Choose Your Local Development Tool:**
+Get started with IMS Laravel API Starter in minutes.
 
-   Select your preferred local development tool, such as [Laragon](https://github.com/leokhoa/laragon),[Laravel Herd](https://herd.laravel.com), XAMPP, WAMP, or any other tool that suits your needs.
+## Prerequisites
 
-   ### Version Requirments ###
-   - Node 16+
-   - PHP version 8.2+
-   - MYSQL version 8.0+
+- PHP 8.2+
+- MySQL 8.0+ or PostgreSQL 12+
+- Node.js 16+
+- Composer
 
+## Standard Setup
 
-2. **Configure Your Environment:**
+### 1. Clone and Configure
 
-   Update your `.env` file with the correct database credentials.
+```bash
+git clone git@github.com:Innovix-Matrix-Systems/ims-laravel-api-starter.git
+cd ims-laravel-api-starter
+cp .env.example .env
+```
 
-   *Copy .env.example to .env:*
+### 2. Install Dependencies
 
-   Before proceeding, copy the .env.example file to .env to set up your environment variables:
+```bash
+composer install
+npm install
+npx husky install
+```
 
-   ```bash
-   cp .env.example .env
-   ```
+### 3. Database Setup
 
+```bash
+php artisan key:generate
+php artisan migrate --seed
+```
 
-3. **Install Dependencies:**
+### 4. Start Development
 
-   To install local development packages, including Husky and other Laravel-specific packages, run the following commands:
+```bash
+php artisan serve
+```
 
-   ```bash
-   npm install #for husky and other Laravel packages
-   npx husky install #only once
-   ```
+Visit: http://localhost:8000
 
-   Run the following command to install the required dependencies using Composer:
+## Default Credentials
 
-   ```bash
-   composer install
-   ```
+**Super Admin**: superadmin@ims.com / 123456
 
-4. **Migrate and Seed the Database:**
-    Initialize and seed the database with default data using:
-    ```bash 
-    php artisan migrate --seed
-    ```
+## Quick Test
 
-    Now, your project is ready for use. You can use the postman collection provided in the repo to start playing with the API. If you've run the seed command, log in with the provided credentials. Customize and expand your application as needed.
+```bash
+# Test API
+curl -X POST http://localhost:8000/api/v1/login \
+  -H "Content-Type: application/json" \
+  -d '{"email": "superadmin@ims.com", "password": "123456"}'
+
+# Test Health
+curl http://localhost:8000/api/health
+
+# Test Documentation
+open http://localhost:8000/docs
+```
+
+## Next Steps
+
+1. **API Documentation**: Visit `/docs` for interactive API docs
+2. **Observability**: Check `/observability` for monitoring tools
+3. **Code Generation**: Use `php artisan make:crud Product` to generate CRUD
+4. **Testing**: Run `php artisan test` to execute test suite
+
+---
+
+*For detailed documentation, see the [Features Guide](features.md).*
