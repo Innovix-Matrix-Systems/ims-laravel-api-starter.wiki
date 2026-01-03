@@ -1,1 +1,1 @@
-**Copyright 2024, @AHS12 All Right Reserved**
+**Copyright 2026, @AHS12 All Right Reserved**
