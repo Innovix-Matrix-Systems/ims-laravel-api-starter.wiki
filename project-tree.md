@@ -254,4 +254,4 @@ php artisan make:migration create_products_table
 
 ---
 
-*For detailed documentation, see the [Features Guide](features.md).*
+*For detailed documentation, see the [Features Guide](features).*
