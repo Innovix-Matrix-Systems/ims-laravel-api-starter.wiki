@@ -1,5 +1,3 @@
-# Documentation
-
 Welcome to the IMS Laravel API Starter documentation. This page contains comprehensive guides for all features and functionality.
 
 ## 📚 Available Guides
