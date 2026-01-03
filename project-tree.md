@@ -1,5 +1,3 @@
-# Project Structure Guide
-
 This document provides a comprehensive overview of the IMS Laravel API Starter project structure, explaining the purpose and organization of each directory and key files.
 
 ## Directory Structure Overview
