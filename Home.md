@@ -4,13 +4,13 @@ Welcome to the IMS Laravel API Starter documentation. This folder contains compr
 
 ## 📚 Available Guides
 
-- **[Features](features.md)** - Complete overview of all built-in features
-- **[Quick Start](quick-start.md)** - Get started in minutes
-- **[App Health Check](app-health-check.md)** - Monitor application health
-- **[Running Tests](running-tests.md)** - Testing guidelines and commands
-- **[Backup System](backup-system.md)** - Application and database backup
-- **[Docker Guide](docker-guide.md)** - Container development setup
-- **[Extra Information](extra-information.md)** - Additional development tools
+- **[Features](features)** - Complete overview of all built-in features
+- **[Quick Start](quick-start)** - Get started in minutes
+- **[App Health Check](app-health-check)** - Monitor application health
+- **[Running Tests](running-tests)** - Testing guidelines and commands
+- **[Backup System](backup-system)** - Application and database backup
+- **[Docker Guide](docker-guide)** - Container development setup
+- **[Extra Information](extra-information)** - Additional development tools
 
 ## 🔗 Quick Links
 
