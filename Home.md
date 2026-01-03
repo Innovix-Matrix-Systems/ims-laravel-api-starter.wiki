@@ -29,7 +29,3 @@ If you need additional assistance:
 - Check the specific guide for your use case
 - Review the codebase for implementation examples
 - Open an issue on GitHub for support
-
----
-
-
