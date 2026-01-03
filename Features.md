@@ -1,6 +1,4 @@
-# Features Guide
-
-Complete overview of all built-in features in IMS Laravel API Starter.
+Complete overview of all built-in features in the IMS Laravel API Starter.
 
 ## 🔐 Authentication & Security
 
