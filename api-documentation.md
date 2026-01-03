@@ -1,5 +1,3 @@
-# API Documentation Guide
-
 Interactive API documentation with multiple interfaces.
 
 <p align="center">
