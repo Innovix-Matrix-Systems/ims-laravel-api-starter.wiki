@@ -1,6 +1,4 @@
-# Quick Start Guide
-
-Get started with IMS Laravel API Starter in minutes.
+Get started with the IMS Laravel API Starter in minutes.
 
 ## Prerequisites
 
