@@ -179,4 +179,4 @@ public function updateProfile(UpdateProfileRequest $request)
 
 
 
-*For detailed documentation, see the [Features Guide](features.md).*
+*For detailed documentation, see the [Features Guide](features).*
