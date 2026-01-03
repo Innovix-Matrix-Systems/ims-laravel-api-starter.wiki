@@ -1,6 +1,4 @@
-# Observability Guide
-
-Monitoring and debugging tools with unified dashboard.
+Monitoring and debugging tools with a unified dashboard.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Innovix-Matrix-Systems/ims-laravel-api-starter/refs/heads/main/image1.png" alt="Observability Dashboard" width="100%" />
