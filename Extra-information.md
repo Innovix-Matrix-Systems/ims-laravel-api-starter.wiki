@@ -38,7 +38,7 @@ php artisan make:service Product/ProductService
 ### Code Quality
 ```bash
 # Fix code style
-php artisan csfixer:run
+php artisan pint
 
 # Clear all caches
 php artisan optimize:clear
@@ -108,7 +108,7 @@ php artisan view:clear
 npx husky install
 
 # Add pre-commit hook
-npx husky add .husky/pre-commit "php artisan csfixer:run"
+npx husky add .husky/pre-commit "php artisan pint"
 ```
 
 ### Pre-commit Checks
